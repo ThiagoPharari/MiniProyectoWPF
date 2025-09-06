@@ -1,0 +1,23 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Colores -->
+    <Color x:Key="PrimaryBlueColor">#2B6CB0</Color>
+    <Color x:Key="PrimaryPurpleColor">#6B46C1</Color>
+    <SolidColorBrush x:Key="PrimaryBlue" Color="{StaticResource PrimaryBlueColor}" />
+    <SolidColorBrush x:Key="PrimaryPurple" Color="{StaticResource PrimaryPurpleColor}" />
+    <SolidColorBrush x:Key="PrimaryBackground" Color="White" />
+
+    <!-- Estilo de botón minimal -->
+    <Style TargetType="Button">
+        <Setter Property="Background" Value="{StaticResource PrimaryBlue}" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="Padding" Value="8,4" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Margin" Value="4" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Height" Value="30" />
+        <Setter Property="HorizontalAlignment" Value="Left" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+</ResourceDictionary>

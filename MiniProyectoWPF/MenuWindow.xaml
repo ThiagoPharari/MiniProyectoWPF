@@ -1,0 +1,46 @@
+﻿<Window x:Class="MiniProyectoWPF.MenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MiniProyectoWPF"
+        mc:Ignorable="d"
+        Title="Menú" Height="600" Width="1000" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Panel lateral -->
+        <StackPanel Grid.Column="0" Background="WhiteSmoke" Margin="10">
+            <TextBlock Text="Menú" FontWeight="Bold" FontSize="16" Margin="6"/>
+            <Expander Header="Operaciones" IsExpanded="True" Margin="4">
+                <StackPanel>
+                    <Button Content="Ingresos (placeholder)" Click="BtnIngresos_Click" Margin="4"/>
+                    <Button Content="Salidas" Click="BtnSalidas_Click" Margin="4"/>
+                </StackPanel>
+            </Expander>
+
+            <Expander Header="Mantenimientos" Margin="4">
+                <StackPanel>
+                    <Button Content="Camiones" Click="BtnCamiones_Click" Margin="4"/>
+                    <Button Content="Conductores" Click="BtnConductores_Click" Margin="4"/>
+                    <Button Content="Transportistas (placeholder)" Click="BtnTransportistas_Click" Margin="4"/>
+                    <Button Content="Productos (placeholder)" Click="BtnProductos_Click" Margin="4"/>
+                </StackPanel>
+            </Expander>
+
+            <Expander Header="Reportes" Margin="4">
+                <StackPanel>
+                    <Button Content="Cargas (placeholder)" Click="BtnCargas_Click" Margin="4"/>
+                    <Button Content="Ingresos (placeholder)" Click="BtnRepIngresos_Click" Margin="4"/>
+                    <Button Content="Salidas (placeholder)" Click="BtnRepSalidas_Click" Margin="4"/>
+                </StackPanel>
+            </Expander>
+        </StackPanel>
+
+        <!-- Área de contenido -->
+        <Frame x:Name="MainFrame" Grid.Column="1" NavigationUIVisibility="Hidden" />
+    </Grid>
+</Window>
